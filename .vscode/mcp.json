@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "learning-path-generator": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["${workspaceFolder}/server.py"]
+    }
+  }
+}
